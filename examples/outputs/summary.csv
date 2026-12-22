@@ -1,0 +1,4 @@
+scenario,replications,days,fill_rate,stockout_days,holding_cost,ordering_cost,shortage_cost,expedite_cost,total_cost,retailer_bullwhip,dc_bullwhip,recovery_days,recovery_rate,avg_retailer_inventory,avg_dc_inventory,total_demand,total_shortage
+baseline,50,180,0.999803,0.980,3225.59,21600.00,45.42,0.00,24871.01,0.9989,0.9989,0.00,1.000,321.52,574.48,28804.13,5.68
+disruption,50,180,0.876069,24.420,2821.84,20069.60,29701.03,0.00,52592.47,2.9579,2.9579,37.58,1.000,280.75,503.09,29957.15,3712.63
+mitigated,50,180,0.998284,2.620,5515.12,21598.80,410.70,10453.50,37978.12,0.9602,0.9602,22.28,1.000,436.29,1095.68,29918.47,51.34
